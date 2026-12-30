@@ -16,7 +16,7 @@ The guide has everything: 56 building steps in 3D, every part on its own, the [s
 |---|---|
 | All 35 beds, ready to print | [player_beds.zip](https://github.com/Apexthe1/player-1200/raw/main/player_beds.zip) |
 | All single parts, for reprints | [player_single_parts.zip](https://github.com/Apexthe1/player-1200/raw/main/player_single_parts.zip) |
-| Paper template for the lettering on the wing, 5 sheets of A4 | [wing_lettering.pdf](https://github.com/Apexthe1/player-1200/raw/main/wing_lettering.pdf) |
+| Paper template for the lettering on the nose, 1 sheet of A4 | [nose_lettering.pdf](https://github.com/Apexthe1/player-1200/raw/main/nose_lettering.pdf) |
 | Everything, including the guide for offline use | [player-1200-main.zip](https://github.com/Apexthe1/player-1200/archive/refs/heads/main.zip) |
 
 For the offline guide, unpack the last zip and open `index.html`.
