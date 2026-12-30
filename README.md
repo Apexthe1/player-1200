@@ -83,67 +83,87 @@ Temperatures, speeds and more: [Printing](https://apexthe1.github.io/player-1200
 
 ## Single parts
 
+Sorted into three folders:
+
+| Folder | What is in it | Files |
+|---|---|---|
+| [PLA-1200](stl/PLA-1200) | All parts of the big plane, the Player 1200 | 55 |
+| [PLA-360](stl/PLA-360) | The mini plane, the Player 360. It prints in one piece | 1 |
+| [T_PLA-1200](stl/T_PLA-1200) | Test pieces for the Player 1200. Print these first | 4 |
+
+### PLA-1200
+
 | Part | Pieces | Material | Set | On bed |
 |---|---|---|---|---|
-| [F1_nose](stl/F1_nose.stl) | 1 | PLA | C | 10 |
-| [F2_wing_bay](stl/F2_wing_bay.stl) | 1 | PLA | C | 11 |
-| [F3_mid_boom](stl/F3_mid_boom.stl) | 1 | LW-PLA | C | 23 |
-| [F4_tail](stl/F4_tail.stl) | 1 | LW-PLA | C | 24 |
-| [joint_ring_1](stl/joint_ring_1.stl) | 1 | PLA | C | 01 |
-| [joint_ring_2](stl/joint_ring_2.stl) | 1 | PLA | C | 12 |
-| [joint_ring_3](stl/joint_ring_3.stl) | 1 | PLA | C | 12 |
-| [firewall_motor_mount](stl/firewall_motor_mount.stl) | 1 | PETG | E | 08 |
-| [hatch_frame](stl/hatch_frame.stl) | 1 | PLA | C | 12 |
-| [hatch](stl/hatch.stl) | 1 | PLA | C | 14 |
-| [hatch_latch](stl/hatch_latch.stl) | 1 | PETG | E | 03 |
-| [battery_tray](stl/battery_tray.stl) | 1 | PLA | C | 13 |
-| [wing_nut_plate_front](stl/wing_nut_plate_front.stl) | 1 | PETG | E | 03 |
-| [wing_nut_plate_rear](stl/wing_nut_plate_rear.stl) | 1 | PETG | E | 03 |
-| [vista_plate](stl/vista_plate.stl) | 1 | PETG | E | 03 |
-| [servo_plate](stl/servo_plate.stl) | 2 | PLA | C | 01 |
-| [camera_pod](stl/camera_pod.stl) | 1 | PLA | C | 12 |
-| [camera_washer](stl/camera_washer.stl) | 4 | PLA | C | 01 |
-| [belly_skid](stl/belly_skid.stl) | 1 | TPU | D | 09 |
-| [wing_center](stl/wing_center.stl) | 1 | LW-PLA | A | 30 |
-| [wing_inner_R](stl/wing_inner_R.stl) | 1 | LW-PLA | A | 31 |
-| [wing_outer_R](stl/wing_outer_R.stl) | 1 | LW-PLA | A | 33 |
-| [wing_tip_R](stl/wing_tip_R.stl) | 1 | LW-PLA | A | 35 |
-| [aileron_R](stl/aileron_R.stl) | 1 | LW-PLA | B | 27 |
-| [servo_cover_R](stl/servo_cover_R.stl) | 1 | PLA | C | 13 |
-| [stab_R](stl/stab_R.stl) | 1 | LW-PLA | B | 25 |
-| [elevator_R](stl/elevator_R.stl) | 1 | LW-PLA | B | 26 |
-| [wing_inner_L](stl/wing_inner_L.stl) | 1 | LW-PLA | A | 32 |
-| [wing_outer_L](stl/wing_outer_L.stl) | 1 | LW-PLA | A | 34 |
-| [wing_tip_L](stl/wing_tip_L.stl) | 1 | LW-PLA | A | 35 |
-| [aileron_L](stl/aileron_L.stl) | 1 | LW-PLA | B | 28 |
-| [servo_cover_L](stl/servo_cover_L.stl) | 1 | PLA | C | 13 |
-| [stab_L](stl/stab_L.stl) | 1 | LW-PLA | B | 25 |
-| [elevator_L](stl/elevator_L.stl) | 1 | LW-PLA | B | 26 |
-| [fin](stl/fin.stl) | 1 | LW-PLA | B | 29 |
-| [rudder](stl/rudder.stl) | 1 | LW-PLA | B | 26 |
-| [tail_joiner_stab](stl/tail_joiner_stab.stl) | 1 | PLA | D | 16 |
-| [tail_joiner_elevator](stl/tail_joiner_elevator.stl) | 1 | PLA | D | 15 |
-| [spar_A1](stl/spar_A1.stl) | 1 | PLA | D | 15 |
-| [spar_A2](stl/spar_A2.stl) | 1 | PLA | D | 15 |
-| [spar_A3](stl/spar_A3.stl) | 1 | PLA | D | 16 |
-| [spar_A4](stl/spar_A4.stl) | 1 | PLA | D | 16 |
-| [spar_B1](stl/spar_B1.stl) | 1 | PLA | D | 17 |
-| [spar_B2](stl/spar_B2.stl) | 1 | PLA | D | 18 |
-| [spar_B3](stl/spar_B3.stl) | 1 | PLA | D | 19 |
-| [spar_C1](stl/spar_C1.stl) | 1 | PLA | D | 20 |
-| [spar_C2](stl/spar_C2.stl) | 1 | PLA | D | 21 |
-| [spar_C3](stl/spar_C3.stl) | 1 | PLA | D | 22 |
-| [control_horn](stl/control_horn.stl) | 4 | PETG | E | 03 |
-| [wing_bush_front](stl/wing_bush_front.stl) | 2 | PLA | C | 12 |
-| [wing_bush_rear](stl/wing_bush_rear.stl) | 2 | PLA | C | 12 |
-| [align_pin](stl/align_pin.stl) | 2 | PLA | C | 01 |
-| [align_pin_short](stl/align_pin_short.stl) | 2 | PLA | C | 01 |
-| [hinge](stl/hinge.stl) | 12 | TPU | C | 04 |
-| [cg_gauge](stl/cg_gauge.stl) | 2 | PLA | C | 13 |
-| [test_wing_fit](stl/test_wing_fit.stl) | 1 | LW-PLA | A | 05 |
-| [test_aileron_fit](stl/test_aileron_fit.stl) | 1 | LW-PLA | B | 06 |
-| [test_fuselage_fit](stl/test_fuselage_fit.stl) | 1 | PLA | C | 01 |
-| [test_spar](stl/test_spar.stl) | 3 | PLA | D | 02 |
-| [mini_plane_all_in_one](stl/mini_plane_all_in_one.stl) | 1 | LW-PLA | F | 07 |
+| [F1_nose](stl/PLA-1200/F1_nose.stl) | 1 | PLA | C | 10 |
+| [F2_wing_bay](stl/PLA-1200/F2_wing_bay.stl) | 1 | PLA | C | 11 |
+| [F3_mid_boom](stl/PLA-1200/F3_mid_boom.stl) | 1 | LW-PLA | C | 23 |
+| [F4_tail](stl/PLA-1200/F4_tail.stl) | 1 | LW-PLA | C | 24 |
+| [joint_ring_1](stl/PLA-1200/joint_ring_1.stl) | 1 | PLA | C | 01 |
+| [joint_ring_2](stl/PLA-1200/joint_ring_2.stl) | 1 | PLA | C | 12 |
+| [joint_ring_3](stl/PLA-1200/joint_ring_3.stl) | 1 | PLA | C | 12 |
+| [firewall_motor_mount](stl/PLA-1200/firewall_motor_mount.stl) | 1 | PETG | E | 08 |
+| [hatch_frame](stl/PLA-1200/hatch_frame.stl) | 1 | PLA | C | 12 |
+| [hatch](stl/PLA-1200/hatch.stl) | 1 | PLA | C | 14 |
+| [hatch_latch](stl/PLA-1200/hatch_latch.stl) | 1 | PETG | E | 03 |
+| [battery_tray](stl/PLA-1200/battery_tray.stl) | 1 | PLA | C | 13 |
+| [wing_nut_plate_front](stl/PLA-1200/wing_nut_plate_front.stl) | 1 | PETG | E | 03 |
+| [wing_nut_plate_rear](stl/PLA-1200/wing_nut_plate_rear.stl) | 1 | PETG | E | 03 |
+| [vista_plate](stl/PLA-1200/vista_plate.stl) | 1 | PETG | E | 03 |
+| [servo_plate](stl/PLA-1200/servo_plate.stl) | 2 | PLA | C | 01 |
+| [camera_pod](stl/PLA-1200/camera_pod.stl) | 1 | PLA | C | 12 |
+| [camera_washer](stl/PLA-1200/camera_washer.stl) | 4 | PLA | C | 01 |
+| [belly_skid](stl/PLA-1200/belly_skid.stl) | 1 | TPU | D | 09 |
+| [wing_center](stl/PLA-1200/wing_center.stl) | 1 | LW-PLA | A | 30 |
+| [wing_inner_R](stl/PLA-1200/wing_inner_R.stl) | 1 | LW-PLA | A | 31 |
+| [wing_outer_R](stl/PLA-1200/wing_outer_R.stl) | 1 | LW-PLA | A | 33 |
+| [wing_tip_R](stl/PLA-1200/wing_tip_R.stl) | 1 | LW-PLA | A | 35 |
+| [aileron_R](stl/PLA-1200/aileron_R.stl) | 1 | LW-PLA | B | 27 |
+| [servo_cover_R](stl/PLA-1200/servo_cover_R.stl) | 1 | PLA | C | 13 |
+| [stab_R](stl/PLA-1200/stab_R.stl) | 1 | LW-PLA | B | 25 |
+| [elevator_R](stl/PLA-1200/elevator_R.stl) | 1 | LW-PLA | B | 26 |
+| [wing_inner_L](stl/PLA-1200/wing_inner_L.stl) | 1 | LW-PLA | A | 32 |
+| [wing_outer_L](stl/PLA-1200/wing_outer_L.stl) | 1 | LW-PLA | A | 34 |
+| [wing_tip_L](stl/PLA-1200/wing_tip_L.stl) | 1 | LW-PLA | A | 35 |
+| [aileron_L](stl/PLA-1200/aileron_L.stl) | 1 | LW-PLA | B | 28 |
+| [servo_cover_L](stl/PLA-1200/servo_cover_L.stl) | 1 | PLA | C | 13 |
+| [stab_L](stl/PLA-1200/stab_L.stl) | 1 | LW-PLA | B | 25 |
+| [elevator_L](stl/PLA-1200/elevator_L.stl) | 1 | LW-PLA | B | 26 |
+| [fin](stl/PLA-1200/fin.stl) | 1 | LW-PLA | B | 29 |
+| [rudder](stl/PLA-1200/rudder.stl) | 1 | LW-PLA | B | 26 |
+| [tail_joiner_stab](stl/PLA-1200/tail_joiner_stab.stl) | 1 | PLA | D | 16 |
+| [tail_joiner_elevator](stl/PLA-1200/tail_joiner_elevator.stl) | 1 | PLA | D | 15 |
+| [spar_A1](stl/PLA-1200/spar_A1.stl) | 1 | PLA | D | 15 |
+| [spar_A2](stl/PLA-1200/spar_A2.stl) | 1 | PLA | D | 15 |
+| [spar_A3](stl/PLA-1200/spar_A3.stl) | 1 | PLA | D | 16 |
+| [spar_A4](stl/PLA-1200/spar_A4.stl) | 1 | PLA | D | 16 |
+| [spar_B1](stl/PLA-1200/spar_B1.stl) | 1 | PLA | D | 17 |
+| [spar_B2](stl/PLA-1200/spar_B2.stl) | 1 | PLA | D | 18 |
+| [spar_B3](stl/PLA-1200/spar_B3.stl) | 1 | PLA | D | 19 |
+| [spar_C1](stl/PLA-1200/spar_C1.stl) | 1 | PLA | D | 20 |
+| [spar_C2](stl/PLA-1200/spar_C2.stl) | 1 | PLA | D | 21 |
+| [spar_C3](stl/PLA-1200/spar_C3.stl) | 1 | PLA | D | 22 |
+| [control_horn](stl/PLA-1200/control_horn.stl) | 4 | PETG | E | 03 |
+| [wing_bush_front](stl/PLA-1200/wing_bush_front.stl) | 2 | PLA | C | 12 |
+| [wing_bush_rear](stl/PLA-1200/wing_bush_rear.stl) | 2 | PLA | C | 12 |
+| [align_pin](stl/PLA-1200/align_pin.stl) | 2 | PLA | C | 01 |
+| [align_pin_short](stl/PLA-1200/align_pin_short.stl) | 2 | PLA | C | 01 |
+| [hinge](stl/PLA-1200/hinge.stl) | 12 | TPU | C | 04 |
+| [cg_gauge](stl/PLA-1200/cg_gauge.stl) | 2 | PLA | C | 13 |
+
+### PLA-360
+
+| Part | Pieces | Material | Set | On bed |
+|---|---|---|---|---|
+| [mini_plane_all_in_one](stl/PLA-360/mini_plane_all_in_one.stl) | 1 | LW-PLA | F | 07 |
+
+### T_PLA-1200
+
+| Part | Pieces | Material | Set | On bed |
+|---|---|---|---|---|
+| [test_wing_fit](stl/T_PLA-1200/test_wing_fit.stl) | 1 | LW-PLA | A | 05 |
+| [test_aileron_fit](stl/T_PLA-1200/test_aileron_fit.stl) | 1 | LW-PLA | B | 06 |
+| [test_fuselage_fit](stl/T_PLA-1200/test_fuselage_fit.stl) | 1 | PLA | C | 01 |
+| [test_spar](stl/T_PLA-1200/test_spar.stl) | 3 | PLA | D | 02 |
 
 ![View from the FPV camera, computer picture](pictures/plane_fpv_view.jpg)
