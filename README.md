@@ -6,7 +6,7 @@ A 3D-printed FPV plane with 1.2 m wingspan, plus the Player 360 mini plane for t
 
 ## [Open the guide](https://apexthe1.github.io/player-1200/)
 
-The guide has everything: 55 building steps in 3D, every part on its own, the [shopping list](https://apexthe1.github.io/player-1200/#shopping), the [wiring](https://apexthe1.github.io/player-1200/#wiring), the tests and [how to fly and land](https://apexthe1.github.io/player-1200/#info).
+The guide has everything: 56 building steps in 3D, every part on its own, the [shopping list](https://apexthe1.github.io/player-1200/#shopping), the [wiring](https://apexthe1.github.io/player-1200/#wiring), the tests and [how to fly and land](https://apexthe1.github.io/player-1200/#info).
 
 > **Untested:** this design was only calculated and checked on the computer. Nobody has printed or flown it yet. Print beds 01 to 06 first and do every test in the guide.
 
@@ -16,6 +16,7 @@ The guide has everything: 55 building steps in 3D, every part on its own, the [s
 |---|---|
 | All 35 beds, ready to print | [player_beds.zip](https://github.com/Apexthe1/player-1200/raw/main/player_beds.zip) |
 | All single parts, for reprints | [player_single_parts.zip](https://github.com/Apexthe1/player-1200/raw/main/player_single_parts.zip) |
+| Paper template for the lettering on the wing, 5 sheets of A4 | [wing_lettering.pdf](https://github.com/Apexthe1/player-1200/raw/main/wing_lettering.pdf) |
 | Everything, including the guide for offline use | [player-1200-main.zip](https://github.com/Apexthe1/player-1200/archive/refs/heads/main.zip) |
 
 For the offline guide, unpack the last zip and open `index.html`.
