@@ -24,7 +24,9 @@ Everything is made for a bed of 220 x 220 mm and a height of 250 mm, for example
 
 ## Wiring
 
-![Wiring diagram](wiring.svg)
+[![Wiring diagram](wiring.png)](wiring.png)
+
+Click the diagram to see it large. For printing on paper or zooming without limit, use [wiring.svg](wiring.svg).
 
 ## Print settings
 
