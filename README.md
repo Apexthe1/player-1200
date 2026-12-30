@@ -43,43 +43,63 @@ Temperatures, speeds and more: [Printing](https://apexthe1.github.io/player-1200
 
 ## Beds
 
+Print them in number order. Sorted into three folders:
+
+| Folder | What is in it | Beds |
+|---|---|---|
+| [T_PLA-1200](plates/T_PLA-1200) | Test beds. Print these first. **They also contain real parts of the big plane**, such as the hinges and control horns | 01 to 06 |
+| [PLA-360](plates/PLA-360) | The mini plane | 07 |
+| [PLA-1200](plates/PLA-1200) | The rest of the big plane | 08 to 35 |
+
+### T_PLA-1200: beds 01 to 06
+
 | Bed | Material | Set | Supports | Time | Weight | Parts |
 |---|---|---|---|---|---|---|
-| [01_TEST_PLA_fit](plates/01_TEST_PLA_fit.stl) | PLA | C | off | 1 h 59 | 25 g | test_fuselage_fit, joint_ring_1, servo_plate, align_pin, align_pin_short, camera_washer |
-| [02_TEST_PLA_spar](plates/02_TEST_PLA_spar.stl) | PLA | D | off | 2 h 02 | 30 g | test_spar |
-| [03_TEST_PETG_small](plates/03_TEST_PETG_small.stl) | PETG | E | off | 1 h 57 | 24 g | vista_plate, control_horn, hatch_latch, wing_nut_plate_front, wing_nut_plate_rear |
-| [04_TEST_TPU_hinges](plates/04_TEST_TPU_hinges.stl) | TPU | C | off | 0 h 44 | 7 g | hinge |
-| [05_TEST_LW_wing](plates/05_TEST_LW_wing.stl) | LW-PLA | A | off | 1 h 00 | 10 g | test_wing_fit |
-| [06_TEST_LW_aileron](plates/06_TEST_LW_aileron.stl) | LW-PLA | B | off | 0 h 23 | 4 g | test_aileron_fit |
-| [07_LW_mini_plane](plates/07_LW_mini_plane.stl) | LW-PLA | F | off | 4 h 43 | 41 g | mini_plane_all_in_one |
-| [08_PETG_motor_mount](plates/08_PETG_motor_mount.stl) | PETG | E | **on** | 2 h 26 | 33 g | firewall_motor_mount |
-| [09_TPU_skid](plates/09_TPU_skid.stl) | TPU | D | off | 2 h 53 | 23 g | belly_skid |
-| [10_PLA_nose](plates/10_PLA_nose.stl) | PLA | C | off | 6 h 29 | 78 g | F1_nose |
-| [11_PLA_wing_bay](plates/11_PLA_wing_bay.stl) | PLA | C | off | 4 h 55 | 62 g | F2_wing_bay |
-| [12_PLA_rings_pod](plates/12_PLA_rings_pod.stl) | PLA | C | off | 3 h 48 | 49 g | joint_ring_2, joint_ring_3, camera_pod, wing_bush_front, wing_bush_rear, hatch_frame |
-| [13_PLA_tray_gauge](plates/13_PLA_tray_gauge.stl) | PLA | C | off | 4 h 18 | 52 g | battery_tray, cg_gauge, servo_cover_R, servo_cover_L |
-| [14_PLA_hatch](plates/14_PLA_hatch.stl) | PLA | C | **on** | 0 h 42 | 10 g | hatch |
-| [15_PLA_spars](plates/15_PLA_spars.stl) | PLA | D | off | 2 h 02 | 31 g | spar_A2, spar_A1, tail_joiner_elevator |
-| [16_PLA_spars](plates/16_PLA_spars.stl) | PLA | D | off | 2 h 11 | 33 g | spar_A3, spar_A4, tail_joiner_stab |
-| [17_PLA_spars](plates/17_PLA_spars.stl) | PLA | D | off | 1 h 05 | 16 g | spar_B1 |
-| [18_PLA_spars](plates/18_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_B2 |
-| [19_PLA_spars](plates/19_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_B3 |
-| [20_PLA_spars](plates/20_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_C1 |
-| [21_PLA_spars](plates/21_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_C2 |
-| [22_PLA_spars](plates/22_PLA_spars.stl) | PLA | D | off | 1 h 05 | 16 g | spar_C3 |
-| [23_LW_mid_boom](plates/23_LW_mid_boom.stl) | LW-PLA | C | off | 4 h 17 | 38 g | F3_mid_boom |
-| [24_LW_tail_boom](plates/24_LW_tail_boom.stl) | LW-PLA | C | off | 3 h 45 | 31 g | F4_tail |
-| [25_LW_stabilisers](plates/25_LW_stabilisers.stl) | LW-PLA | B | off | 3 h 56 | 44 g | stab_R, stab_L |
-| [26_LW_elevators_rudder](plates/26_LW_elevators_rudder.stl) | LW-PLA | B | off | 3 h 28 | 37 g | elevator_R, elevator_L, rudder |
-| [27_LW_aileron_R](plates/27_LW_aileron_R.stl) | LW-PLA | B | off | 2 h 00 | 20 g | aileron_R |
-| [28_LW_aileron_L](plates/28_LW_aileron_L.stl) | LW-PLA | B | off | 2 h 00 | 20 g | aileron_L |
-| [29_LW_fin](plates/29_LW_fin.stl) | LW-PLA | B | off | 1 h 31 | 17 g | fin |
-| [30_LW_wing_center](plates/30_LW_wing_center.stl) | LW-PLA | A | off | 7 h 09 | 64 g | wing_center |
-| [31_LW_wing_inner_R](plates/31_LW_wing_inner_R.stl) | LW-PLA | A | off | 8 h 26 | 76 g | wing_inner_R |
-| [32_LW_wing_inner_L](plates/32_LW_wing_inner_L.stl) | LW-PLA | A | off | 8 h 28 | 76 g | wing_inner_L |
-| [33_LW_wing_outer_R](plates/33_LW_wing_outer_R.stl) | LW-PLA | A | off | 6 h 14 | 60 g | wing_outer_R |
-| [34_LW_wing_outer_L](plates/34_LW_wing_outer_L.stl) | LW-PLA | A | off | 6 h 13 | 60 g | wing_outer_L |
-| [35_LW_wing_tips](plates/35_LW_wing_tips.stl) | LW-PLA | A | off | 1 h 31 | 15 g | wing_tip_R, wing_tip_L |
+| [01_TEST_PLA_fit](plates/T_PLA-1200/01_TEST_PLA_fit.stl) | PLA | C | off | 1 h 59 | 25 g | test_fuselage_fit, joint_ring_1, servo_plate, align_pin, align_pin_short, camera_washer |
+| [02_TEST_PLA_spar](plates/T_PLA-1200/02_TEST_PLA_spar.stl) | PLA | D | off | 2 h 02 | 30 g | test_spar |
+| [03_TEST_PETG_small](plates/T_PLA-1200/03_TEST_PETG_small.stl) | PETG | E | off | 1 h 57 | 24 g | vista_plate, control_horn, hatch_latch, wing_nut_plate_front, wing_nut_plate_rear |
+| [04_TEST_TPU_hinges](plates/T_PLA-1200/04_TEST_TPU_hinges.stl) | TPU | C | off | 0 h 44 | 7 g | hinge |
+| [05_TEST_LW_wing](plates/T_PLA-1200/05_TEST_LW_wing.stl) | LW-PLA | A | off | 1 h 00 | 10 g | test_wing_fit |
+| [06_TEST_LW_aileron](plates/T_PLA-1200/06_TEST_LW_aileron.stl) | LW-PLA | B | off | 0 h 23 | 4 g | test_aileron_fit |
+
+### PLA-360: bed 07
+
+| Bed | Material | Set | Supports | Time | Weight | Parts |
+|---|---|---|---|---|---|---|
+| [07_LW_mini_plane](plates/PLA-360/07_LW_mini_plane.stl) | LW-PLA | F | off | 4 h 43 | 41 g | mini_plane_all_in_one |
+
+### PLA-1200: beds 08 to 35
+
+| Bed | Material | Set | Supports | Time | Weight | Parts |
+|---|---|---|---|---|---|---|
+| [08_PETG_motor_mount](plates/PLA-1200/08_PETG_motor_mount.stl) | PETG | E | **on** | 2 h 26 | 33 g | firewall_motor_mount |
+| [09_TPU_skid](plates/PLA-1200/09_TPU_skid.stl) | TPU | D | off | 2 h 53 | 23 g | belly_skid |
+| [10_PLA_nose](plates/PLA-1200/10_PLA_nose.stl) | PLA | C | off | 6 h 29 | 78 g | F1_nose |
+| [11_PLA_wing_bay](plates/PLA-1200/11_PLA_wing_bay.stl) | PLA | C | off | 4 h 55 | 62 g | F2_wing_bay |
+| [12_PLA_rings_pod](plates/PLA-1200/12_PLA_rings_pod.stl) | PLA | C | off | 3 h 48 | 49 g | joint_ring_2, joint_ring_3, camera_pod, wing_bush_front, wing_bush_rear, hatch_frame |
+| [13_PLA_tray_gauge](plates/PLA-1200/13_PLA_tray_gauge.stl) | PLA | C | off | 4 h 18 | 52 g | battery_tray, cg_gauge, servo_cover_R, servo_cover_L |
+| [14_PLA_hatch](plates/PLA-1200/14_PLA_hatch.stl) | PLA | C | **on** | 0 h 42 | 10 g | hatch |
+| [15_PLA_spars](plates/PLA-1200/15_PLA_spars.stl) | PLA | D | off | 2 h 02 | 31 g | spar_A2, spar_A1, tail_joiner_elevator |
+| [16_PLA_spars](plates/PLA-1200/16_PLA_spars.stl) | PLA | D | off | 2 h 11 | 33 g | spar_A3, spar_A4, tail_joiner_stab |
+| [17_PLA_spars](plates/PLA-1200/17_PLA_spars.stl) | PLA | D | off | 1 h 05 | 16 g | spar_B1 |
+| [18_PLA_spars](plates/PLA-1200/18_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_B2 |
+| [19_PLA_spars](plates/PLA-1200/19_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_B3 |
+| [20_PLA_spars](plates/PLA-1200/20_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_C1 |
+| [21_PLA_spars](plates/PLA-1200/21_PLA_spars.stl) | PLA | D | off | 1 h 10 | 18 g | spar_C2 |
+| [22_PLA_spars](plates/PLA-1200/22_PLA_spars.stl) | PLA | D | off | 1 h 05 | 16 g | spar_C3 |
+| [23_LW_mid_boom](plates/PLA-1200/23_LW_mid_boom.stl) | LW-PLA | C | off | 4 h 17 | 38 g | F3_mid_boom |
+| [24_LW_tail_boom](plates/PLA-1200/24_LW_tail_boom.stl) | LW-PLA | C | off | 3 h 45 | 31 g | F4_tail |
+| [25_LW_stabilisers](plates/PLA-1200/25_LW_stabilisers.stl) | LW-PLA | B | off | 3 h 56 | 44 g | stab_R, stab_L |
+| [26_LW_elevators_rudder](plates/PLA-1200/26_LW_elevators_rudder.stl) | LW-PLA | B | off | 3 h 28 | 37 g | elevator_R, elevator_L, rudder |
+| [27_LW_aileron_R](plates/PLA-1200/27_LW_aileron_R.stl) | LW-PLA | B | off | 2 h 00 | 20 g | aileron_R |
+| [28_LW_aileron_L](plates/PLA-1200/28_LW_aileron_L.stl) | LW-PLA | B | off | 2 h 00 | 20 g | aileron_L |
+| [29_LW_fin](plates/PLA-1200/29_LW_fin.stl) | LW-PLA | B | off | 1 h 31 | 17 g | fin |
+| [30_LW_wing_center](plates/PLA-1200/30_LW_wing_center.stl) | LW-PLA | A | off | 7 h 09 | 64 g | wing_center |
+| [31_LW_wing_inner_R](plates/PLA-1200/31_LW_wing_inner_R.stl) | LW-PLA | A | off | 8 h 26 | 76 g | wing_inner_R |
+| [32_LW_wing_inner_L](plates/PLA-1200/32_LW_wing_inner_L.stl) | LW-PLA | A | off | 8 h 28 | 76 g | wing_inner_L |
+| [33_LW_wing_outer_R](plates/PLA-1200/33_LW_wing_outer_R.stl) | LW-PLA | A | off | 6 h 14 | 60 g | wing_outer_R |
+| [34_LW_wing_outer_L](plates/PLA-1200/34_LW_wing_outer_L.stl) | LW-PLA | A | off | 6 h 13 | 60 g | wing_outer_L |
+| [35_LW_wing_tips](plates/PLA-1200/35_LW_wing_tips.stl) | LW-PLA | A | off | 1 h 31 | 15 g | wing_tip_R, wing_tip_L |
 
 ## Single parts
 
