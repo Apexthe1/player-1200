@@ -6,7 +6,7 @@ A 3D-printed FPV plane with 1.2 m wingspan, plus the Player 360 mini plane for t
 
 ## [Open the guide](https://apexthe1.github.io/player-1200/)
 
-The guide has everything: 56 building steps in 3D, every part on its own, the [shopping list](https://apexthe1.github.io/player-1200/#shopping), the [wiring](https://apexthe1.github.io/player-1200/#wiring), the tests and [how to fly and land](https://apexthe1.github.io/player-1200/#info).
+The guide has everything: 58 building steps in 3D, every part on its own, the [shopping list](https://apexthe1.github.io/player-1200/#shopping), the [wiring](https://apexthe1.github.io/player-1200/#wiring), the tests and [how to fly and land](https://apexthe1.github.io/player-1200/#info).
 
 > **Untested:** this design was only calculated and checked on the computer. Nobody has printed or flown it yet. Print beds 01 to 06 first and do every test in the guide.
 
@@ -56,9 +56,9 @@ Print them in number order. Sorted into three folders:
 
 | Bed | Material | Set | Supports | Time | Weight | Parts |
 |---|---|---|---|---|---|---|
-| [01_TEST_PLA_fit](plates/T_PLA-1200/01_TEST_PLA_fit.stl) | PLA | C | off | 1 h 59 | 25 g | test_fuselage_fit, joint_ring_1, servo_plate, align_pin, align_pin_short, camera_washer |
+| [01_TEST_PLA_fit](plates/T_PLA-1200/01_TEST_PLA_fit.stl) | PLA | C | off | 1 h 57 | 24 g | test_fuselage_fit, joint_ring_1, servo_plate, align_pin, align_pin_short, camera_washer |
 | [02_TEST_PLA_spar](plates/T_PLA-1200/02_TEST_PLA_spar.stl) | PLA | D | off | 2 h 02 | 30 g | test_spar |
-| [03_TEST_PETG_small](plates/T_PLA-1200/03_TEST_PETG_small.stl) | PETG | E | off | 1 h 57 | 24 g | vista_plate, control_horn, hatch_latch, wing_nut_plate_front, wing_nut_plate_rear |
+| [03_TEST_PETG_small](plates/T_PLA-1200/03_TEST_PETG_small.stl) | PETG | E | off | 3 h 37 | 44 g | camera_pod, pod_nut_plate, control_horn, hatch_latch, wing_nut_plate_front, wing_nut_plate_rear |
 | [04_TEST_TPU_hinges](plates/T_PLA-1200/04_TEST_TPU_hinges.stl) | TPU | C | off | 0 h 44 | 7 g | hinge |
 | [05_TEST_LW_wing](plates/T_PLA-1200/05_TEST_LW_wing.stl) | LW-PLA | A | off | 1 h 00 | 10 g | test_wing_fit |
 | [06_TEST_LW_aileron](plates/T_PLA-1200/06_TEST_LW_aileron.stl) | LW-PLA | B | off | 0 h 23 | 4 g | test_aileron_fit |
@@ -67,17 +67,17 @@ Print them in number order. Sorted into three folders:
 
 | Bed | Material | Set | Supports | Time | Weight | Parts |
 |---|---|---|---|---|---|---|
-| [07_LW_mini_plane](plates/PLA-360/07_LW_mini_plane.stl) | LW-PLA | F | off | 4 h 43 | 41 g | mini_plane_all_in_one |
+| [07_LW_mini_plane](plates/PLA-360/07_LW_mini_plane.stl) | LW-PLA | F | off | 4 h 43 | 42 g | mini_plane_all_in_one |
 
 ### PLA-1200: beds 08 to 35
 
 | Bed | Material | Set | Supports | Time | Weight | Parts |
 |---|---|---|---|---|---|---|
-| [08_PETG_motor_mount](plates/PLA-1200/08_PETG_motor_mount.stl) | PETG | E | **on** | 2 h 26 | 33 g | firewall_motor_mount |
+| [08_PETG_motor_mount](plates/PLA-1200/08_PETG_motor_mount.stl) | PETG | E | **on** | 2 h 23 | 33 g | firewall_motor_mount |
 | [09_TPU_skid](plates/PLA-1200/09_TPU_skid.stl) | TPU | D | off | 2 h 53 | 23 g | belly_skid |
-| [10_PLA_nose](plates/PLA-1200/10_PLA_nose.stl) | PLA | C | off | 6 h 29 | 78 g | F1_nose |
+| [10_PLA_nose](plates/PLA-1200/10_PLA_nose.stl) | PLA | C | off | 7 h 12 | 87 g | F1_nose |
 | [11_PLA_wing_bay](plates/PLA-1200/11_PLA_wing_bay.stl) | PLA | C | off | 4 h 55 | 62 g | F2_wing_bay |
-| [12_PLA_rings_pod](plates/PLA-1200/12_PLA_rings_pod.stl) | PLA | C | off | 3 h 48 | 49 g | joint_ring_2, joint_ring_3, camera_pod, wing_bush_front, wing_bush_rear, hatch_frame |
+| [12_PLA_rings_frame](plates/PLA-1200/12_PLA_rings_frame.stl) | PLA | C | off | 2 h 18 | 30 g | joint_ring_2, joint_ring_3, wing_bush_front, wing_bush_rear, hatch_frame |
 | [13_PLA_tray_gauge](plates/PLA-1200/13_PLA_tray_gauge.stl) | PLA | C | off | 4 h 18 | 52 g | battery_tray, cg_gauge, servo_cover_R, servo_cover_L |
 | [14_PLA_hatch](plates/PLA-1200/14_PLA_hatch.stl) | PLA | C | **on** | 0 h 42 | 10 g | hatch |
 | [15_PLA_spars](plates/PLA-1200/15_PLA_spars.stl) | PLA | D | off | 2 h 02 | 31 g | spar_A2, spar_A1, tail_joiner_elevator |
@@ -130,9 +130,9 @@ Sorted into three folders:
 | [battery_tray](stl/PLA-1200/battery_tray.stl) | 1 | PLA | C | 13 |
 | [wing_nut_plate_front](stl/PLA-1200/wing_nut_plate_front.stl) | 1 | PETG | E | 03 |
 | [wing_nut_plate_rear](stl/PLA-1200/wing_nut_plate_rear.stl) | 1 | PETG | E | 03 |
-| [vista_plate](stl/PLA-1200/vista_plate.stl) | 1 | PETG | E | 03 |
+| [pod_nut_plate](stl/PLA-1200/pod_nut_plate.stl) | 1 | PETG | E | 03 |
 | [servo_plate](stl/PLA-1200/servo_plate.stl) | 2 | PLA | C | 01 |
-| [camera_pod](stl/PLA-1200/camera_pod.stl) | 1 | PLA | C | 12 |
+| [camera_pod](stl/PLA-1200/camera_pod.stl) | 1 | PETG | E | 03 |
 | [camera_washer](stl/PLA-1200/camera_washer.stl) | 4 | PLA | C | 01 |
 | [belly_skid](stl/PLA-1200/belly_skid.stl) | 1 | TPU | D | 09 |
 | [wing_center](stl/PLA-1200/wing_center.stl) | 1 | LW-PLA | A | 30 |
